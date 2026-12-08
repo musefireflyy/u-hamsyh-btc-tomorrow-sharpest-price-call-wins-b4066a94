@@ -1,5 +1,8 @@
 #!/usr/bin/env python3
-"""BTC tomorrow price call. Writes one forecast to /output/entry.txt."""
+"""BTC tomorrow price call. Writes one forecast to /output/entry.txt.
+The call is two sentences: the expected move with its catalyst, then the
+exact invalidation level where the call is dead. Written verbatim.
+"""
 
 import os
 
